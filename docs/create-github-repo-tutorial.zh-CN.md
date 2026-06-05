@@ -39,7 +39,7 @@ GH_TOKEN: not available
 GITHUB_TOKEN: not available
 Git Credential Manager account: not available
 Target remote: https://github.com/This-myh/awesome-skills-list.git
-Remote repository status: not found before creation
+Remote repository status: created on GitHub, then pushed from local main
 ```
 
 这意味着：本地项目可以完整创建并提交，`origin` 也可以提前配置；但如果要由命令行自动创建 GitHub 远端仓库，需要额外满足以下任一条件：
@@ -172,15 +172,10 @@ git push -u origin main
 
 ```bash
 git remote add origin https://github.com/This-myh/awesome-skills-list.git
-```
-
-尚未完成：
-
-```bash
 git push -u origin main
 ```
 
-原因：远端仓库当前还不存在，且本地没有 `gh` 或 GitHub token 可以自动创建它。
+本次远端仓库由用户在 GitHub 网页创建为空仓库。仓库创建完成后，本地 `git push -u origin main` 成功把 `main` 分支推送到 GitHub，并设置了本地分支跟踪 `origin/main`。
 
 ## 7. 推送后检查
 
