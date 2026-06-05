@@ -1,0 +1,151 @@
+# Awesome Skills List
+
+简体中文 | [English](./README.md)
+
+> 一个精选 GitHub Skills 与 SKILL.md 资源的导航清单。
+
+## 项目简介
+
+Awesome Skills List 是一个基于 README 的 Skills 导航清单项目，用于发现 GitHub 上已经开源的 AI Skills、Agent Skills 与 `SKILL.md` 资源。
+
+本项目不是为了开发新的 Skill 框架，而是收集有代表性的开源 Skill 资源，按平台和使用场景分类展示，并让用户可以直接跳转到对应仓库或 `SKILL.md` 文件。
+
+## 项目特点
+
+- 精选 GitHub 上的 Skills 与 SKILL.md 资源
+- 覆盖 OpenAI、Claude、Codex、ChatGPT 及社区 Skills
+- 按平台和使用场景分类
+- 支持点击名称直接跳转到仓库或 SKILL.md 文件
+- 方便阅读、收藏和贡献
+- 适合开发者、研究生、内容创作者、求职者和 AI 工具用户
+
+## 快速导航
+
+- [Official / 官方 Skills](#official--官方-skills)
+- [Development / 编程开发](#development--编程开发)
+- [Document / 文档处理](#document--文档处理)
+- [Research / 科研学习](#research--科研学习)
+- [Writing / 内容写作](#writing--内容写作)
+- [Job Search / 求职简历](#job-search--求职简历)
+- [Marketing / 营销运营](#marketing--营销运营)
+- [Automation / 自动化工作流](#automation--自动化工作流)
+- [Multimodal / 多模态处理](#multimodal--多模态处理)
+- [Others / 其他](#others--其他)
+
+## Skill 分类
+
+### Official / 官方 Skills
+
+| Skill | Platform | Category | Description | Use Case | Recommend | Link |
+|---|---|---|---|---|---|---|
+| [OpenAI Skills](https://github.com/openai/skills) | OpenAI / Codex / ChatGPT | Official | OpenAI 官方 Skills 资源与 Agent 工作流示例。 | 学习 Skill 结构、构建 OpenAI 兼容 Skills | ⭐⭐⭐⭐⭐ | [查看](https://github.com/openai/skills) |
+| [Anthropic Skills](https://github.com/anthropics/skills) | Claude | Official | Anthropic 官方 Skills 示例与可复用 Skill 包。 | 学习 Claude Skills、改造官方示例 | ⭐⭐⭐⭐⭐ | [查看](https://github.com/anthropics/skills) |
+
+### Development / 编程开发
+
+| Skill | Platform | Category | Description | Use Case | Recommend | Link |
+|---|---|---|---|---|---|---|
+| [Codex Skills](https://github.com/am-will/codex-skills) | Codex | Development | 面向 Codex 的社区 Skills 与工作流辅助资源集合。 | 编程辅助、仓库自动化、Codex 自定义 | ⭐⭐⭐⭐ | [查看](https://github.com/am-will/codex-skills) |
+| [Superpowers](https://github.com/obra/superpowers) | Claude / Codex | Development | 基于 Skills 的工程工作流体系，覆盖规划、调试、TDD 和代码审查。 | TDD、系统调试、开发计划、工程工作流 | ⭐⭐⭐⭐ | [查看](https://github.com/obra/superpowers) |
+
+### Document / 文档处理
+
+| Skill | Platform | Category | Description | Use Case | Recommend | Link |
+|---|---|---|---|---|---|---|
+| [Claude Office Skills](https://github.com/claude-office-skills/skills) | Claude | Document | 面向 Office 的文档、表格、演示文稿与相关工作流 Skills。 | Word、Excel、PowerPoint 和商务文档处理 | ⭐⭐⭐⭐⭐ | [查看](https://github.com/claude-office-skills/skills) |
+
+### Research / 科研学习
+
+| Skill | Platform | Category | Description | Use Case | Recommend | Link |
+|---|---|---|---|---|---|---|
+| [AI Research Skills](https://github.com/WenyuChiou/ai-research-skills) | Claude / AI Agents | Research | 面向学术与技术研究流程的 Skills 集合。 | 文献综述、研究规划、论文工作流 | ⭐⭐⭐⭐ | [查看](https://github.com/WenyuChiou/ai-research-skills) |
+| [Deep Research Skills](https://github.com/Weizhena/Deep-Research-skills) | Claude / AI Agents | Research | 聚焦深度研究和结构化信息收集的 Skills。 | 深度调研、资料综合、研究报告 | ⭐⭐⭐⭐ | [查看](https://github.com/Weizhena/Deep-Research-skills) |
+
+### Writing / 内容写作
+
+| Skill | Platform | Category | Description | Use Case | Recommend | Link |
+|---|---|---|---|---|---|---|
+| [Claude Skills](https://github.com/alirezarezvani/claude-skills) | Claude | Writing | 覆盖写作、生产力和专业任务的 Claude Skills 社区集合。 | 内容写作、可复用提示、Skill 发现 | ⭐⭐⭐⭐ | [查看](https://github.com/alirezarezvani/claude-skills) |
+
+### Job Search / 求职简历
+
+| Skill | Platform | Category | Description | Use Case | Recommend | Link |
+|---|---|---|---|---|---|---|
+| [Resume Tailoring Skill](https://github.com/varunr89/resume-tailoring-skill) | Claude | Job Search | 用于根据岗位描述和求职目标定制简历的 Skill。 | 简历优化、求职申请准备 | ⭐⭐⭐ | [查看](https://github.com/varunr89/resume-tailoring-skill) |
+
+### Marketing / 营销运营
+
+| Skill | Platform | Category | Description | Use Case | Recommend | Link |
+|---|---|---|---|---|---|---|
+| [Marketing Skills](https://github.com/robertbstillwell/marketing-skills) | Claude | Marketing | 面向营销活动与内容工作流的 Skills 集合。 | 营销文案、活动策划、品牌传播 | ⭐⭐⭐ | [查看](https://github.com/robertbstillwell/marketing-skills) |
+
+### Automation / 自动化工作流
+
+| Skill | Platform | Category | Description | Use Case | Recommend | Link |
+|---|---|---|---|---|---|---|
+| [Oh My Skills](https://github.com/akillness/oh-my-skills) | Claude / AI Agents | Automation | 包含多种可复用 Agent 工作流 Skills 的社区集合。 | Agent 工作流、任务自动化、Skill 浏览 | ⭐⭐⭐⭐ | [查看](https://github.com/akillness/oh-my-skills) |
+| [Agent Skills](https://github.com/jakenuts/agent-skills) | Claude / AI Agents | Automation | 用于重复性工作流的实用 Agent Skills 集合。 | 工作流自动化、任务执行、Agent 能力扩展 | ⭐⭐⭐⭐ | [查看](https://github.com/jakenuts/agent-skills) |
+
+### Multimodal / 多模态处理
+
+| Skill | Platform | Category | Description | Use Case | Recommend | Link |
+|---|---|---|---|---|---|---|
+| [Hugging Face Skills](https://github.com/huggingface/skills) | Hugging Face / AI Agents | Multimodal | Hugging Face 提供的 AI 模型与 Agent 工作流 Skills 资源。 | 模型辅助工作流、多模态和 AI 工具探索 | ⭐⭐⭐⭐ | [查看](https://github.com/huggingface/skills) |
+
+### Others / 其他
+
+| Skill | Platform | Category | Description | Use Case | Recommend | Link |
+|---|---|---|---|---|---|---|
+| [Awesome Agent Skills](https://github.com/VoltAgent/awesome-agent-skills) | AI Agents | Others | 收集 Agent Skills 和相关资源的导航清单。 | 发现更多 Skill 集合和 Agent 资源 | ⭐⭐⭐⭐ | [查看](https://github.com/VoltAgent/awesome-agent-skills) |
+| [Awesome Claude Skills](https://github.com/BehiSecc/awesome-claude-skills) | Claude | Others | 面向 Claude Skills 的社区维护资源清单。 | 查找 Claude 生态的社区 Skill 资源 | ⭐⭐⭐ | [查看](https://github.com/BehiSecc/awesome-claude-skills) |
+
+## 推荐指数说明
+
+| 推荐指数 | 含义 |
+|---|---|
+| ⭐⭐⭐⭐⭐ | 强烈推荐，功能清晰，文档完善，适合优先使用 |
+| ⭐⭐⭐⭐ | 推荐，功能实用，有较好参考价值 |
+| ⭐⭐⭐ | 可用，适合特定场景 |
+| ⭐⭐ | 一般，仅供参考 |
+| ⭐ | 不成熟，暂不推荐 |
+
+## 收录标准
+
+一个 Skill 被收录需要尽量满足以下条件：
+
+1. 来自公开 GitHub 仓库。
+2. 具有清晰的 README 或 SKILL.md 文件。
+3. 能够说明该 Skill 的功能、适用场景和使用方式。
+4. 与 AI Agent、ChatGPT、Claude、Codex、OpenAI、自动化工作流或 SKILL.md 资源相关。
+5. 链接有效，仓库没有明显失效。
+6. 不包含恶意代码、违法内容或明显侵权内容。
+
+## 贡献指南
+
+欢迎提交 Pull Request 补充新的 Skills。
+
+请按照以下格式添加：
+
+| Skill | Platform | Category | Description | Use Case | Recommend | Link |
+|---|---|---|---|---|---|---|
+
+提交前请确认：
+
+1. 链接有效。
+2. 项目确实与 Skills、AI Agent Skills 或 SKILL.md 资源相关。
+3. 简介客观准确，不夸大功能。
+4. 分类合理。
+5. 不添加广告、推广或无关项目。
+
+## 后续计划
+
+- [ ] 收录 30 个高质量 Skills 与 SKILL.md 资源
+- [ ] 增加更多官方和社区 Skill 集合
+- [ ] 增加 GitHub Stars 和更新时间
+- [ ] 增加自动检查失效链接脚本
+- [ ] 增加贡献模板
+- [ ] 后续可选：使用 GitHub Pages 生成可搜索网页
+
+## 许可证
+
+本项目使用 [MIT License](./LICENSE)。

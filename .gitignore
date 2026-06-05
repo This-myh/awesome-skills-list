@@ -1,0 +1,13 @@
+.DS_Store
+node_modules/
+.env
+__pycache__/
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# OS and editor files
+Thumbs.db
+desktop.ini
