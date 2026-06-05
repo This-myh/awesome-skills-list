@@ -21,6 +21,7 @@ The goal is not to build a new skill framework. The goal is to collect represent
 
 ## Quick Navigation
 
+- [Installed Skills Snapshot](./docs/installed-skills.md)
 - [Official Skills](#official--official-skills)
 - [Development](#development)
 - [Document](#document)

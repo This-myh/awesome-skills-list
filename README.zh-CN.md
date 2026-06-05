@@ -21,6 +21,7 @@ Awesome Skills List 是一个基于 README 的 Skills 导航清单项目，用�
 
 ## 快速导航
 
+- [当前已安装 Skills 清单](./docs/installed-skills.zh-CN.md)
 - [Official / 官方 Skills](#official--官方-skills)
 - [Development / 编程开发](#development--编程开发)
 - [Document / 文档处理](#document--文档处理)
