@@ -30,6 +30,23 @@ awesome-skills-list
 
 结果：当前账号安装范围内没有发现同名仓库，因此可以创建新仓库。
 
+本次执行环境检查结果：
+
+```text
+GitHub connector profile: This-myh
+gh CLI: not available
+GH_TOKEN: not available
+GITHUB_TOKEN: not available
+Target remote: https://github.com/This-myh/awesome-skills-list.git
+Remote repository status: not found before creation
+```
+
+这意味着：本地项目可以完整创建并提交，`origin` 也可以提前配置；但如果要由命令行自动创建 GitHub 远端仓库，需要额外满足以下任一条件：
+
+1. 已安装并登录 GitHub CLI。
+2. 当前 shell 中有具备 `repo` 创建权限的 `GH_TOKEN` 或 `GITHUB_TOKEN`。
+3. GitHub 连接器暴露了“创建仓库”动作。
+
 ## 3. 验证首版收录链接
 
 为了避免 README 中出现虚构仓库，先通过 GitHub 连接器验证候选仓库是否存在。
@@ -109,6 +126,12 @@ git commit -m "feat: initialize awesome skills list"
 
 说明：需求文档本身用于本地开发参考，不一定适合公开发布，所以默认不加入首个提交。
 
+本次实际创建的首次提交为：
+
+```text
+48bafcf feat: initialize awesome skills list
+```
+
 ## 6. 创建 GitHub 远端仓库
 
 推荐创建公开仓库：
@@ -134,6 +157,20 @@ gh repo create This-myh/awesome-skills-list --public --source . --remote origin 
 git remote add origin https://github.com/This-myh/awesome-skills-list.git
 git push -u origin main
 ```
+
+本次已经完成：
+
+```bash
+git remote add origin https://github.com/This-myh/awesome-skills-list.git
+```
+
+尚未完成：
+
+```bash
+git push -u origin main
+```
+
+原因：远端仓库当前还不存在，且本地没有 `gh` 或 GitHub token 可以自动创建它。
 
 ## 7. 推送后检查
 
