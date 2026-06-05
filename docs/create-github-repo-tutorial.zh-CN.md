@@ -37,6 +37,7 @@ GitHub connector profile: This-myh
 gh CLI: not available
 GH_TOKEN: not available
 GITHUB_TOKEN: not available
+Git Credential Manager account: not available
 Target remote: https://github.com/This-myh/awesome-skills-list.git
 Remote repository status: not found before creation
 ```
@@ -46,6 +47,15 @@ Remote repository status: not found before creation
 1. 已安装并登录 GitHub CLI。
 2. 当前 shell 中有具备 `repo` 创建权限的 `GH_TOKEN` 或 `GITHUB_TOKEN`。
 3. GitHub 连接器暴露了“创建仓库”动作。
+
+本次尝试过 Git Credential Manager 登录：
+
+```bash
+git credential-manager github login
+git credential-manager github login --no-ui
+```
+
+结果：两个登录流程都没有在当前自动化环境中完成授权，也没有写入 GitHub 账号凭据。
 
 ## 3. 验证首版收录链接
 
