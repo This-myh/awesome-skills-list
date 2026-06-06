@@ -4,7 +4,9 @@
 
 [仓库](https://github.com/HKUSTDial/Supervisor-Skills)
 
-本页把 `Supervisor-Skills` 记录为一个上游来源项目。下面这些条目是该项目内部的模块或子技能，不应该在主 README 里重复作为顶层项目出现。
+上游来源：`HKUSTDial/Supervisor-Skills`。
+
+下面这些模块属于同一个仓库。它们可以放在详情页里，不应在主 README 中重复作为顶层项目出现。
 
 ## 模块概览
 

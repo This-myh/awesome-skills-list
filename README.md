@@ -2,22 +2,21 @@
 
 [简体中文](./README.zh-CN.md) | English
 
-> A curated list of useful Skills and SKILL.md resources from GitHub.
+> Useful Skills and SKILL.md resources from GitHub.
 
-## Project Introduction
+## About
 
-Awesome Skills List is a README-first navigation project for discovering useful AI Skills, Agent Skills, and `SKILL.md` resources published on GitHub.
+Entries are grouped by platform and use case.
 
-The goal is not to build a new skill framework. The goal is to collect representative open-source skill resources, organize them by platform and use case, and make it easy for users to jump directly to the related repository or `SKILL.md` file.
+Each row links to the upstream repository or file. When a local install uses only part of a larger repository, the main list keeps the upstream repository as the entry and puts module details in a separate page.
 
 ## Features
 
-- Curated Skills and SKILL.md resources from GitHub
-- Covers OpenAI, Claude, Codex, ChatGPT and community-built skills
-- Organized by platform and use case
-- Direct links to repositories or SKILL.md files
-- Easy to read, collect and contribute
-- Suitable for developers, researchers, writers, students and AI users
+- Real GitHub repositories checked before adding
+- Official and community skills for OpenAI, Claude, Codex, ChatGPT, and agents
+- Grouped by category and use case
+- Links to upstream repositories or `SKILL.md` files
+- English and Chinese README versions
 
 ## Quick Navigation
 
@@ -90,7 +89,7 @@ The goal is not to build a new skill framework. The goal is to collect represent
 |---|---|---|---|---|---|---|
 | [Oh My Skills](https://github.com/akillness/oh-my-skills) | Claude / AI Agents | Automation | A community skill collection with multiple reusable agent workflow skills. | Agent workflows, reusable task automation, skill browsing | ⭐⭐⭐⭐ | [View](https://github.com/akillness/oh-my-skills) |
 | [Agent Skills](https://github.com/jakenuts/agent-skills) | Claude / AI Agents | Automation | A practical collection of agent skills for repeatable workflows. | Workflow automation, task execution, agent capability extension | ⭐⭐⭐⭐ | [View](https://github.com/jakenuts/agent-skills) |
-| [agency-agents](https://github.com/msitarzewski/agency-agents) | Claude / Codex / Multi-tool | Automation | A complete AI agency-style agent collection. The local Codex setup only adapts part of it, but the upstream project contains 225 entries across 16 groups; see the [full roster](./docs/repositories/agency-agents.md). | Role-based specialist agents for engineering, design, marketing, product, security, testing, support and more | ⭐⭐⭐⭐⭐ | [View](https://github.com/msitarzewski/agency-agents) |
+| [agency-agents](https://github.com/msitarzewski/agency-agents) | Claude / Codex / Multi-tool | Automation | 225 role-agent files across 16 groups. The local Codex setup adapts only a subset; see the [full roster](./docs/repositories/agency-agents.md). | Specialist agents for engineering, design, marketing, product, security, testing, support and more | ⭐⭐⭐⭐⭐ | [View](https://github.com/msitarzewski/agency-agents) |
 
 ### Multimodal
 
@@ -102,7 +101,7 @@ The goal is not to build a new skill framework. The goal is to collect represent
 
 | Skill | Platform | Category | Description | Use Case | Recommend | Link |
 |---|---|---|---|---|---|---|
-| [Awesome Agent Skills](https://github.com/VoltAgent/awesome-agent-skills) | AI Agents | Others | A curated list of agent skill resources and related repositories. | Discovering more skill collections and agent resources | ⭐⭐⭐⭐ | [View](https://github.com/VoltAgent/awesome-agent-skills) |
+| [Awesome Agent Skills](https://github.com/VoltAgent/awesome-agent-skills) | AI Agents | Others | Agent skill resources and related repositories. | Discovering more skill collections and agent resources | ⭐⭐⭐⭐ | [View](https://github.com/VoltAgent/awesome-agent-skills) |
 | [Awesome Claude Skills](https://github.com/BehiSecc/awesome-claude-skills) | Claude | Others | A community-maintained list focused on Claude Skills. | Finding Claude-oriented community skill resources | ⭐⭐⭐ | [View](https://github.com/BehiSecc/awesome-claude-skills) |
 
 ## Rating

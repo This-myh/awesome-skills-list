@@ -2,22 +2,21 @@
 
 简体中文 | [English](./README.md)
 
-> 一个精选 GitHub Skills 与 SKILL.md 资源的导航清单。
+> GitHub Skills 与 SKILL.md 资源清单。
 
-## 项目简介
+## 简介
 
-Awesome Skills List 是一个基于 README 的 Skills 导航清单项目，用于发现 GitHub 上已经开源的 AI Skills、Agent Skills 与 `SKILL.md` 资源。
+整理 GitHub 上值得看的 Skills、Agent Skills 和 `SKILL.md` 资源，按平台和使用场景分类。
 
-本项目不是为了开发新的 Skill 框架，而是收集有代表性的开源 Skill 资源，按平台和使用场景分类展示，并让用户可以直接跳转到对应仓库或 `SKILL.md` 文件。
+每条尽量链接到上游仓库或具体文件。如果本地只安装了某个大仓库的一部分，主列表仍按上游仓库收录，子模块放到详情页。
 
 ## 项目特点
 
-- 精选 GitHub 上的 Skills 与 SKILL.md 资源
+- 只收录确认存在的 GitHub 资源
 - 覆盖 OpenAI、Claude、Codex、ChatGPT 及社区 Skills
-- 按平台和使用场景分类
-- 支持点击名称直接跳转到仓库或 SKILL.md 文件
-- 方便阅读、收藏和贡献
-- 适合开发者、研究生、内容创作者、求职者和 AI 工具用户
+- 按类别和使用场景整理
+- 直接链接到上游仓库或 `SKILL.md` 文件
+- 提供中英文 README
 
 ## 快速导航
 
@@ -90,7 +89,7 @@ Awesome Skills List 是一个基于 README 的 Skills 导航清单项目，用�
 |---|---|---|---|---|---|---|
 | [Oh My Skills](https://github.com/akillness/oh-my-skills) | Claude / AI Agents | Automation | 包含多种可复用 Agent 工作流 Skills 的社区集合。 | Agent 工作流、任务自动化、Skill 浏览 | ⭐⭐⭐⭐ | [查看](https://github.com/akillness/oh-my-skills) |
 | [Agent Skills](https://github.com/jakenuts/agent-skills) | Claude / AI Agents | Automation | 用于重复性工作流的实用 Agent Skills 集合。 | 工作流自动化、任务执行、Agent 能力扩展 | ⭐⭐⭐⭐ | [查看](https://github.com/jakenuts/agent-skills) |
-| [agency-agents](https://github.com/msitarzewski/agency-agents) | Claude / Codex / Multi-tool | Automation | 完整的 AI agency 式 agents 集合。当前本地 Codex 只适配安装了其中一部分，但上游项目包含 16 个分组、225 个条目；见[完整清单](./docs/repositories/agency-agents.zh-CN.md)。 | 工程、设计、营销、产品、安全、测试、支持等角色化 specialist agents | ⭐⭐⭐⭐⭐ | [查看](https://github.com/msitarzewski/agency-agents) |
+| [agency-agents](https://github.com/msitarzewski/agency-agents) | Claude / Codex / Multi-tool | Automation | 上游仓库包含 16 个分组、225 个角色代理文件。当前本地 Codex 只适配其中一部分；见[完整清单](./docs/repositories/agency-agents.zh-CN.md)。 | 工程、设计、营销、产品、安全、测试、支持等 specialist agents | ⭐⭐⭐⭐⭐ | [查看](https://github.com/msitarzewski/agency-agents) |
 
 ### Multimodal / 多模态处理
 

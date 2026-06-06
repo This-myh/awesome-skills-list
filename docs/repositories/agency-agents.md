@@ -4,9 +4,9 @@
 
 [Repository](https://github.com/msitarzewski/agency-agents)
 
-This page lists the upstream `agency-agents` repository as a complete source project, not as the partial local router skills installed in this Codex environment.
+Upstream source: `msitarzewski/agency-agents`.
 
-The local Codex setup currently adapts only part of this repository through `engineering-agent-router`, `marketing-agent-router`, and `product-agent-router`. The upstream repository itself contains a much broader multi-division agent collection.
+The local Codex setup adapts only three router skills from it: `engineering-agent-router`, `marketing-agent-router`, and `product-agent-router`. The roster below follows the upstream repository, not the local subset.
 
 ## Summary
 

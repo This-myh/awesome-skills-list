@@ -4,9 +4,9 @@
 
 [仓库链接](https://github.com/msitarzewski/agency-agents)
 
-本页按上游仓库 `agency-agents` 的完整项目来列出，而不是按当前 Codex 环境里局部安装的路由技能来命名。
+上游来源：`msitarzewski/agency-agents`。
 
-当前本地 Codex 环境只适配安装了其中一部分：`engineering-agent-router`、`marketing-agent-router` 和 `product-agent-router`。上游仓库本身包含更完整的多分组 agent 集合。
+本地 Codex 只适配了其中三个路由技能：`engineering-agent-router`、`marketing-agent-router` 和 `product-agent-router`。下面的清单按上游仓库列，不按本地安装子集列。
 
 ## 汇总
 

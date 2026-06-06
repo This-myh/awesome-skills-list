@@ -4,7 +4,9 @@
 
 [Repository](https://github.com/HKUSTDial/Supervisor-Skills)
 
-This page records `Supervisor-Skills` as one upstream source project. The items below are internal modules or subskills from that project and should not be duplicated as separate top-level entries in the main README.
+Upstream source: `HKUSTDial/Supervisor-Skills`.
+
+The modules below belong to the same repository. They should stay in this detail page, not as duplicate top-level entries in the main README.
 
 ## Module Overview
 

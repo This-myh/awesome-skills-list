@@ -2,9 +2,9 @@
 
 [简体中文](./installed-skills.zh-CN.md) | English
 
-This page records the Skills currently installed in this Codex environment as of 2026-06-05.
+Skills installed in this Codex environment on 2026-06-05.
 
-Only public-safe metadata is included: skill name, source group, and a short focus summary. Local filesystem paths and full skill contents are intentionally not published.
+Published fields: skill name, source group, and a short focus summary. Local paths and full skill files are omitted.
 
 ## Summary
 
@@ -24,7 +24,7 @@ Only public-safe metadata is included: skill name, source group, and a short foc
 
 ## Verified Source Repositories
 
-These links map the locally installed user skills and router skills back to public GitHub repositories.
+Public source repositories for the user-installed skills and router skills.
 
 | Local Skill | Source Repository | Notes |
 |---|---|---|
