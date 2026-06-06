@@ -48,7 +48,6 @@ Awesome Skills List 是一个基于 README 的 Skills 导航清单项目，用�
 |---|---|---|---|---|---|---|
 | [Codex Skills](https://github.com/am-will/codex-skills) | Codex | Development | 面向 Codex 的社区 Skills 与工作流辅助资源集合。 | 编程辅助、仓库自动化、Codex 自定义 | ⭐⭐⭐⭐ | [查看](https://github.com/am-will/codex-skills) |
 | [Superpowers](https://github.com/obra/superpowers) | Claude / Codex | Development | 基于 Skills 的工程工作流体系，覆盖规划、调试、TDD 和代码审查。 | TDD、系统调试、开发计划、工程工作流 | ⭐⭐⭐⭐ | [查看](https://github.com/obra/superpowers) |
-| [Engineering Agent Router](https://github.com/msitarzewski/agency-agents) | Codex / AI Agents | Development | 本地路由 Skill，改编自 agency-agents 的工程角色指导，覆盖前端、后端、MVP 和微信小程序开发。 | 工程任务路由、角色化实现指导 | ⭐⭐⭐⭐ | [查看](https://github.com/msitarzewski/agency-agents) |
 
 ### Document / 文档处理
 
@@ -91,7 +90,6 @@ Awesome Skills List 是一个基于 README 的 Skills 导航清单项目，用�
 | Skill | Platform | Category | Description | Use Case | Recommend | Link |
 |---|---|---|---|---|---|---|
 | [Marketing Skills](https://github.com/robertbstillwell/marketing-skills) | Claude | Marketing | 面向营销活动与内容工作流的 Skills 集合。 | 营销文案、活动策划、品牌传播 | ⭐⭐⭐ | [查看](https://github.com/robertbstillwell/marketing-skills) |
-| [Marketing Agent Router](https://github.com/msitarzewski/agency-agents) | Codex / AI Agents | Marketing | 本地路由 Skill，改编自 agency-agents 的营销角色指导，目前聚焦小红书/RedNote 运营。 | 社交电商、内容策略、达人合作、活动策划 | ⭐⭐⭐⭐ | [查看](https://github.com/msitarzewski/agency-agents) |
 
 ### Automation / 自动化工作流
 
@@ -99,6 +97,7 @@ Awesome Skills List 是一个基于 README 的 Skills 导航清单项目，用�
 |---|---|---|---|---|---|---|
 | [Oh My Skills](https://github.com/akillness/oh-my-skills) | Claude / AI Agents | Automation | 包含多种可复用 Agent 工作流 Skills 的社区集合。 | Agent 工作流、任务自动化、Skill 浏览 | ⭐⭐⭐⭐ | [查看](https://github.com/akillness/oh-my-skills) |
 | [Agent Skills](https://github.com/jakenuts/agent-skills) | Claude / AI Agents | Automation | 用于重复性工作流的实用 Agent Skills 集合。 | 工作流自动化、任务执行、Agent 能力扩展 | ⭐⭐⭐⭐ | [查看](https://github.com/jakenuts/agent-skills) |
+| [agency-agents](https://github.com/msitarzewski/agency-agents) | Claude / Codex / Multi-tool | Automation | 完整的 AI agency 式 agents 集合。当前本地 Codex 只适配安装了其中一部分，但上游项目包含 16 个分组、225 个条目；见[完整清单](./docs/repositories/agency-agents.zh-CN.md)。 | 工程、设计、营销、产品、安全、测试、支持等角色化 specialist agents | ⭐⭐⭐⭐⭐ | [查看](https://github.com/msitarzewski/agency-agents) |
 
 ### Multimodal / 多模态处理
 
@@ -112,7 +111,6 @@ Awesome Skills List 是一个基于 README 的 Skills 导航清单项目，用�
 |---|---|---|---|---|---|---|
 | [Awesome Agent Skills](https://github.com/VoltAgent/awesome-agent-skills) | AI Agents | Others | 收集 Agent Skills 和相关资源的导航清单。 | 发现更多 Skill 集合和 Agent 资源 | ⭐⭐⭐⭐ | [查看](https://github.com/VoltAgent/awesome-agent-skills) |
 | [Awesome Claude Skills](https://github.com/BehiSecc/awesome-claude-skills) | Claude | Others | 面向 Claude Skills 的社区维护资源清单。 | 查找 Claude 生态的社区 Skill 资源 | ⭐⭐⭐ | [查看](https://github.com/BehiSecc/awesome-claude-skills) |
-| [Product Agent Router](https://github.com/msitarzewski/agency-agents) | Codex / AI Agents | Others | 本地路由 Skill，改编自 agency-agents 的产品经理角色指导。 | PRD、产品发现、路线图、GTM 简报、结果衡量 | ⭐⭐⭐⭐ | [查看](https://github.com/msitarzewski/agency-agents) |
 
 ## 推荐指数说明
 

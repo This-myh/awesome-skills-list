@@ -48,7 +48,6 @@ The goal is not to build a new skill framework. The goal is to collect represent
 |---|---|---|---|---|---|---|
 | [Codex Skills](https://github.com/am-will/codex-skills) | Codex | Development | A community collection of Codex-oriented skills and workflow helpers. | Coding assistance, repo automation, Codex customization | ⭐⭐⭐⭐ | [View](https://github.com/am-will/codex-skills) |
 | [Superpowers](https://github.com/obra/superpowers) | Claude / Codex | Development | A skill-based development workflow system for disciplined coding, planning, debugging and review. | TDD, debugging, planning, engineering workflows | ⭐⭐⭐⭐ | [View](https://github.com/obra/superpowers) |
-| [Engineering Agent Router](https://github.com/msitarzewski/agency-agents) | Codex / AI Agents | Development | A local router skill adapted from agency-agents engineering role guidance for frontend, backend, MVP, and WeChat Mini Program work. | Engineering task routing, role-based implementation guidance | ⭐⭐⭐⭐ | [View](https://github.com/msitarzewski/agency-agents) |
 
 ### Document
 
@@ -91,7 +90,6 @@ The goal is not to build a new skill framework. The goal is to collect represent
 | Skill | Platform | Category | Description | Use Case | Recommend | Link |
 |---|---|---|---|---|---|---|
 | [Marketing Skills](https://github.com/robertbstillwell/marketing-skills) | Claude | Marketing | A marketing-focused skill collection for campaign and content workflows. | Marketing copy, campaign planning, brand communication | ⭐⭐⭐ | [View](https://github.com/robertbstillwell/marketing-skills) |
-| [Marketing Agent Router](https://github.com/msitarzewski/agency-agents) | Codex / AI Agents | Marketing | A local router skill adapted from agency-agents marketing role guidance, currently focused on Xiaohongshu/RedNote work. | Social commerce, content strategy, creator collaboration, campaign planning | ⭐⭐⭐⭐ | [View](https://github.com/msitarzewski/agency-agents) |
 
 ### Automation
 
@@ -99,6 +97,7 @@ The goal is not to build a new skill framework. The goal is to collect represent
 |---|---|---|---|---|---|---|
 | [Oh My Skills](https://github.com/akillness/oh-my-skills) | Claude / AI Agents | Automation | A community skill collection with multiple reusable agent workflow skills. | Agent workflows, reusable task automation, skill browsing | ⭐⭐⭐⭐ | [View](https://github.com/akillness/oh-my-skills) |
 | [Agent Skills](https://github.com/jakenuts/agent-skills) | Claude / AI Agents | Automation | A practical collection of agent skills for repeatable workflows. | Workflow automation, task execution, agent capability extension | ⭐⭐⭐⭐ | [View](https://github.com/jakenuts/agent-skills) |
+| [agency-agents](https://github.com/msitarzewski/agency-agents) | Claude / Codex / Multi-tool | Automation | A complete AI agency-style agent collection. The local Codex setup only adapts part of it, but the upstream project contains 225 entries across 16 groups; see the [full roster](./docs/repositories/agency-agents.md). | Role-based specialist agents for engineering, design, marketing, product, security, testing, support and more | ⭐⭐⭐⭐⭐ | [View](https://github.com/msitarzewski/agency-agents) |
 
 ### Multimodal
 
@@ -112,7 +111,6 @@ The goal is not to build a new skill framework. The goal is to collect represent
 |---|---|---|---|---|---|---|
 | [Awesome Agent Skills](https://github.com/VoltAgent/awesome-agent-skills) | AI Agents | Others | A curated list of agent skill resources and related repositories. | Discovering more skill collections and agent resources | ⭐⭐⭐⭐ | [View](https://github.com/VoltAgent/awesome-agent-skills) |
 | [Awesome Claude Skills](https://github.com/BehiSecc/awesome-claude-skills) | Claude | Others | A community-maintained list focused on Claude Skills. | Finding Claude-oriented community skill resources | ⭐⭐⭐ | [View](https://github.com/BehiSecc/awesome-claude-skills) |
-| [Product Agent Router](https://github.com/msitarzewski/agency-agents) | Codex / AI Agents | Others | A local router skill adapted from agency-agents product management role guidance. | PRDs, product discovery, roadmap planning, GTM briefs, outcome measurement | ⭐⭐⭐⭐ | [View](https://github.com/msitarzewski/agency-agents) |
 
 ## Rating
 

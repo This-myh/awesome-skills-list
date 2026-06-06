@@ -32,9 +32,7 @@
 | academic-research-suite upstream | [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | 被 Codex 包 vendored 的上游 ARS 工作流套件。 |
 | experiment-agent | [Imbad0202/experiment-agent](https://github.com/Imbad0202/experiment-agent) | 被 Codex 包引入的实验规划资源。 |
 | supervisor and subskills | [HKUSTDial/Supervisor-Skills](https://github.com/HKUSTDial/Supervisor-Skills) | supervisor、idea-evaluator、tech-paper-template、benchmark-paper-template、intro-drafter、figure-designer、pre-submission-reviewer、vibe-research-workflow 的来源仓库。 |
-| engineering-agent-router | [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | 本地路由 Skill，改编自工程角色参考。 |
-| marketing-agent-router | [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | 本地路由 Skill，改编自营销角色参考。 |
-| product-agent-router | [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | 本地路由 Skill，改编自产品角色参考。 |
+| agency-agents | [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | 完整的上游 agent 集合。本地 Codex 只适配了 Engineering、Marketing、Product 路由子集；见[完整清单](./repositories/agency-agents.zh-CN.md)。 |
 
 ## Skills
 
