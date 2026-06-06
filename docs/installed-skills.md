@@ -31,7 +31,7 @@ These links map the locally installed user skills and router skills back to publ
 | academic-research-suite | [Imbad0202/academic-research-skills-codex](https://github.com/Imbad0202/academic-research-skills-codex) | Codex adapter package installed locally. |
 | academic-research-suite upstream | [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | Upstream ARS workflow suite vendored by the Codex package. |
 | experiment-agent | [Imbad0202/experiment-agent](https://github.com/Imbad0202/experiment-agent) | Experiment planning resource vendored by the Codex package. |
-| supervisor and subskills | [HKUSTDial/Supervisor-Skills](https://github.com/HKUSTDial/Supervisor-Skills) | Source repository for supervisor, idea-evaluator, tech-paper-template, benchmark-paper-template, intro-drafter, figure-designer, pre-submission-reviewer, and vibe-research-workflow. |
+| supervisor and subskills | [HKUSTDial/Supervisor-Skills](https://github.com/HKUSTDial/Supervisor-Skills) | Source repository for the locally installed supervisor router and subskills; see the [module overview](./repositories/supervisor-skills.md). |
 | agency-agents | [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | Complete upstream agent collection. Local Codex only adapts the Engineering, Marketing, and Product router subset; see the [full roster](./repositories/agency-agents.md). |
 
 ## Skills
