@@ -190,7 +190,34 @@ git push -u origin main
 7. 至少包含 10 个真实存在的资源条目。
 8. `LICENSE` 显示为 MIT License。
 
-## 8. 后续维护建议
+## 8. 维护已安装 Skills 映射
+
+当本地安装的 Skill 来自一个上游仓库的内部模块时，主 README 应按“上游仓库 / 项目”收录，而不是按本地子 skill 名称重复收录。
+
+本次维护中修正过两个典型情况：
+
+1. `msitarzewski/agency-agents` 是完整上游仓库，本地只安装了 Engineering、Marketing、Product 等路由子集；主 README 只保留 `agency-agents` 一条，完整清单放到 `docs/repositories/agency-agents*.md`。
+2. `HKUSTDial/Supervisor-Skills` 是完整上游仓库，`idea-evaluator`、`tech-paper-template`、`figure-designer` 等只是内部模块；主 README 只保留 `Supervisor-Skills` 一条，模块说明放到 `docs/repositories/supervisor-skills*.md`。
+
+维护时建议按以下顺序操作：
+
+```bash
+git status --short --branch
+git diff -- README.md README.zh-CN.md docs/installed-skills.md docs/installed-skills.zh-CN.md
+git diff --check
+git add README.md README.zh-CN.md docs/installed-skills.md docs/installed-skills.zh-CN.md docs/repositories/<repo>.md docs/repositories/<repo>.zh-CN.md
+git commit -m "docs: collapse subskills under source repo"
+git push
+```
+
+提交前必须检查：
+
+- 主 README 中不能把同一上游仓库的内部子 skill 当作独立项目重复列出。
+- 详情页可以列内部模块，但要明确这些模块属于同一个来源仓库。
+- 不要提交本地绝对路径、用户目录、工具缓存目录或私有配置路径。
+- 需求文档如果只用于本地参考，继续保持未跟踪状态，不加入公开仓库。
+
+## 9. 后续维护建议
 
 后续可以逐步补充：
 
