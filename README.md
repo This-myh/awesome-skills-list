@@ -48,6 +48,7 @@ The goal is not to build a new skill framework. The goal is to collect represent
 |---|---|---|---|---|---|---|
 | [Codex Skills](https://github.com/am-will/codex-skills) | Codex | Development | A community collection of Codex-oriented skills and workflow helpers. | Coding assistance, repo automation, Codex customization | ⭐⭐⭐⭐ | [View](https://github.com/am-will/codex-skills) |
 | [Superpowers](https://github.com/obra/superpowers) | Claude / Codex | Development | A skill-based development workflow system for disciplined coding, planning, debugging and review. | TDD, debugging, planning, engineering workflows | ⭐⭐⭐⭐ | [View](https://github.com/obra/superpowers) |
+| [Engineering Agent Router](https://github.com/msitarzewski/agency-agents) | Codex / AI Agents | Development | A local router skill adapted from agency-agents engineering role guidance for frontend, backend, MVP, and WeChat Mini Program work. | Engineering task routing, role-based implementation guidance | ⭐⭐⭐⭐ | [View](https://github.com/msitarzewski/agency-agents) |
 
 ### Document
 
@@ -61,6 +62,17 @@ The goal is not to build a new skill framework. The goal is to collect represent
 |---|---|---|---|---|---|---|
 | [AI Research Skills](https://github.com/WenyuChiou/ai-research-skills) | Claude / AI Agents | Research | A research-oriented skill collection for academic and technical research workflows. | Literature review, research planning, paper workflows | ⭐⭐⭐⭐ | [View](https://github.com/WenyuChiou/ai-research-skills) |
 | [Deep Research Skills](https://github.com/Weizhena/Deep-Research-skills) | Claude / AI Agents | Research | Skills focused on deep research and structured information gathering. | Deep research, source synthesis, research reports | ⭐⭐⭐⭐ | [View](https://github.com/Weizhena/Deep-Research-skills) |
+| [Academic Research Suite for Codex](https://github.com/Imbad0202/academic-research-skills-codex) | Codex | Research | Codex-native academic research suite adapted from upstream ARS workflows and experiment-agent resources. | Deep research, literature review, paper drafting, manuscript review, experiment planning | ⭐⭐⭐⭐⭐ | [View](https://github.com/Imbad0202/academic-research-skills-codex) |
+| [Academic Research Skills](https://github.com/Imbad0202/academic-research-skills) | Claude / Codex | Research | Upstream academic research workflow suite covering deep research, paper writing, review, and research pipelines. | Research-to-paper workflows, citation checks, reviewer simulation | ⭐⭐⭐⭐⭐ | [View](https://github.com/Imbad0202/academic-research-skills) |
+| [Experiment Agent](https://github.com/Imbad0202/experiment-agent) | AI Agents | Research | Experiment-planning resource vendored into the local Academic Research Suite installation. | Experiment design, execution planning, validation support | ⭐⭐⭐⭐ | [View](https://github.com/Imbad0202/experiment-agent) |
+| [Supervisor Skills](https://github.com/HKUSTDial/Supervisor-Skills) | Claude / Codex | Research | Advisor-style research supervision suite for idea evaluation, paper structure, figures, introductions, and submission review. | Graduate research guidance, paper planning, submission readiness | ⭐⭐⭐⭐⭐ | [View](https://github.com/HKUSTDial/Supervisor-Skills) |
+| [Idea Evaluator](https://github.com/HKUSTDial/Supervisor-Skills) | Claude / Codex | Research | Supervisor subskill for evaluating preliminary research ideas against novelty, feasibility, impact, and fatal flaws. | Research idea assessment, advisor-style verdicts | ⭐⭐⭐⭐ | [View](https://github.com/HKUSTDial/Supervisor-Skills) |
+| [Tech Paper Template](https://github.com/HKUSTDial/Supervisor-Skills) | Claude / Codex | Research | Supervisor subskill for building a technical paper's logical skeleton before drafting. | Paper structure planning, contribution and challenge alignment | ⭐⭐⭐⭐ | [View](https://github.com/HKUSTDial/Supervisor-Skills) |
+| [Benchmark Paper Template](https://github.com/HKUSTDial/Supervisor-Skills) | Claude / Codex | Research | Supervisor subskill for benchmark and evaluation paper structure. | Benchmark design, dataset construction, evaluation planning | ⭐⭐⭐⭐ | [View](https://github.com/HKUSTDial/Supervisor-Skills) |
+| [Intro Drafter](https://github.com/HKUSTDial/Supervisor-Skills) | Claude / Codex | Research | Supervisor subskill for drafting a six-part technical paper introduction outline. | Introduction logic, research story repair, contribution framing | ⭐⭐⭐⭐ | [View](https://github.com/HKUSTDial/Supervisor-Skills) |
+| [Figure Designer](https://github.com/HKUSTDial/Supervisor-Skills) | Claude / Codex | Research | Supervisor subskill for designing motivated examples, method overviews, and experimental result figures. | Figure 1 design, methodology diagrams, result visualization | ⭐⭐⭐⭐ | [View](https://github.com/HKUSTDial/Supervisor-Skills) |
+| [Pre-submission Reviewer](https://github.com/HKUSTDial/Supervisor-Skills) | Claude / Codex | Research | Supervisor subskill for checking paper logic, writing, grammar, LaTeX, and figure quality before submission. | Pre-submission paper audit, proofreading, final readiness review | ⭐⭐⭐⭐ | [View](https://github.com/HKUSTDial/Supervisor-Skills) |
+| [Vibe Research Workflow](https://github.com/HKUSTDial/Supervisor-Skills) | Claude / Codex | Research | Supervisor subskill for responsible AI-assisted research workflows across coding, figures, and writing. | AI-assisted research governance, tool choice, workflow planning | ⭐⭐⭐⭐ | [View](https://github.com/HKUSTDial/Supervisor-Skills) |
 
 ### Writing
 
@@ -79,6 +91,7 @@ The goal is not to build a new skill framework. The goal is to collect represent
 | Skill | Platform | Category | Description | Use Case | Recommend | Link |
 |---|---|---|---|---|---|---|
 | [Marketing Skills](https://github.com/robertbstillwell/marketing-skills) | Claude | Marketing | A marketing-focused skill collection for campaign and content workflows. | Marketing copy, campaign planning, brand communication | ⭐⭐⭐ | [View](https://github.com/robertbstillwell/marketing-skills) |
+| [Marketing Agent Router](https://github.com/msitarzewski/agency-agents) | Codex / AI Agents | Marketing | A local router skill adapted from agency-agents marketing role guidance, currently focused on Xiaohongshu/RedNote work. | Social commerce, content strategy, creator collaboration, campaign planning | ⭐⭐⭐⭐ | [View](https://github.com/msitarzewski/agency-agents) |
 
 ### Automation
 
@@ -99,6 +112,7 @@ The goal is not to build a new skill framework. The goal is to collect represent
 |---|---|---|---|---|---|---|
 | [Awesome Agent Skills](https://github.com/VoltAgent/awesome-agent-skills) | AI Agents | Others | A curated list of agent skill resources and related repositories. | Discovering more skill collections and agent resources | ⭐⭐⭐⭐ | [View](https://github.com/VoltAgent/awesome-agent-skills) |
 | [Awesome Claude Skills](https://github.com/BehiSecc/awesome-claude-skills) | Claude | Others | A community-maintained list focused on Claude Skills. | Finding Claude-oriented community skill resources | ⭐⭐⭐ | [View](https://github.com/BehiSecc/awesome-claude-skills) |
+| [Product Agent Router](https://github.com/msitarzewski/agency-agents) | Codex / AI Agents | Others | A local router skill adapted from agency-agents product management role guidance. | PRDs, product discovery, roadmap planning, GTM briefs, outcome measurement | ⭐⭐⭐⭐ | [View](https://github.com/msitarzewski/agency-agents) |
 
 ## Rating
 

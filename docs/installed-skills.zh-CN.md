@@ -22,6 +22,20 @@
 | Zotero plugin | 1 |
 | **合计** | **53** |
 
+## 已验证来源仓库
+
+这些链接把本地已安装的用户技能和路由技能对应到公开 GitHub 仓库。
+
+| 本地 Skill | 来源仓库 | 说明 |
+|---|---|---|
+| academic-research-suite | [Imbad0202/academic-research-skills-codex](https://github.com/Imbad0202/academic-research-skills-codex) | 本地安装的 Codex adapter 包。 |
+| academic-research-suite upstream | [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | 被 Codex 包 vendored 的上游 ARS 工作流套件。 |
+| experiment-agent | [Imbad0202/experiment-agent](https://github.com/Imbad0202/experiment-agent) | 被 Codex 包引入的实验规划资源。 |
+| supervisor and subskills | [HKUSTDial/Supervisor-Skills](https://github.com/HKUSTDial/Supervisor-Skills) | supervisor、idea-evaluator、tech-paper-template、benchmark-paper-template、intro-drafter、figure-designer、pre-submission-reviewer、vibe-research-workflow 的来源仓库。 |
+| engineering-agent-router | [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | 本地路由 Skill，改编自工程角色参考。 |
+| marketing-agent-router | [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | 本地路由 Skill，改编自营销角色参考。 |
+| product-agent-router | [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | 本地路由 Skill，改编自产品角色参考。 |
+
 ## Skills
 
 | Skill | 来源分组 | 简要用途 |

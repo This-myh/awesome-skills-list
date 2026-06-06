@@ -48,6 +48,7 @@ Awesome Skills List 是一个基于 README 的 Skills 导航清单项目，用�
 |---|---|---|---|---|---|---|
 | [Codex Skills](https://github.com/am-will/codex-skills) | Codex | Development | 面向 Codex 的社区 Skills 与工作流辅助资源集合。 | 编程辅助、仓库自动化、Codex 自定义 | ⭐⭐⭐⭐ | [查看](https://github.com/am-will/codex-skills) |
 | [Superpowers](https://github.com/obra/superpowers) | Claude / Codex | Development | 基于 Skills 的工程工作流体系，覆盖规划、调试、TDD 和代码审查。 | TDD、系统调试、开发计划、工程工作流 | ⭐⭐⭐⭐ | [查看](https://github.com/obra/superpowers) |
+| [Engineering Agent Router](https://github.com/msitarzewski/agency-agents) | Codex / AI Agents | Development | 本地路由 Skill，改编自 agency-agents 的工程角色指导，覆盖前端、后端、MVP 和微信小程序开发。 | 工程任务路由、角色化实现指导 | ⭐⭐⭐⭐ | [查看](https://github.com/msitarzewski/agency-agents) |
 
 ### Document / 文档处理
 
@@ -61,6 +62,17 @@ Awesome Skills List 是一个基于 README 的 Skills 导航清单项目，用�
 |---|---|---|---|---|---|---|
 | [AI Research Skills](https://github.com/WenyuChiou/ai-research-skills) | Claude / AI Agents | Research | 面向学术与技术研究流程的 Skills 集合。 | 文献综述、研究规划、论文工作流 | ⭐⭐⭐⭐ | [查看](https://github.com/WenyuChiou/ai-research-skills) |
 | [Deep Research Skills](https://github.com/Weizhena/Deep-Research-skills) | Claude / AI Agents | Research | 聚焦深度研究和结构化信息收集的 Skills。 | 深度调研、资料综合、研究报告 | ⭐⭐⭐⭐ | [查看](https://github.com/Weizhena/Deep-Research-skills) |
+| [Academic Research Suite for Codex](https://github.com/Imbad0202/academic-research-skills-codex) | Codex | Research | 面向 Codex 的学术研究套件，改编自上游 ARS 工作流和 experiment-agent 资源。 | 深度研究、文献综述、论文写作、稿件审查、实验规划 | ⭐⭐⭐⭐⭐ | [查看](https://github.com/Imbad0202/academic-research-skills-codex) |
+| [Academic Research Skills](https://github.com/Imbad0202/academic-research-skills) | Claude / Codex | Research | 上游学术研究工作流套件，覆盖深度研究、论文写作、论文审查和研究流水线。 | 研究到论文流程、引用检查、模拟审稿 | ⭐⭐⭐⭐⭐ | [查看](https://github.com/Imbad0202/academic-research-skills) |
+| [Experiment Agent](https://github.com/Imbad0202/experiment-agent) | AI Agents | Research | 已被本地 Academic Research Suite 引入的实验规划资源。 | 实验设计、执行规划、验证支持 | ⭐⭐⭐⭐ | [查看](https://github.com/Imbad0202/experiment-agent) |
+| [Supervisor Skills](https://github.com/HKUSTDial/Supervisor-Skills) | Claude / Codex | Research | 导师式科研监督技能套件，覆盖研究想法评估、论文结构、图表、引言和投稿前审查。 | 研究生科研指导、论文规划、投稿准备 | ⭐⭐⭐⭐⭐ | [查看](https://github.com/HKUSTDial/Supervisor-Skills) |
+| [Idea Evaluator](https://github.com/HKUSTDial/Supervisor-Skills) | Claude / Codex | Research | Supervisor 子技能，用于从新颖性、可行性、影响力和致命缺陷等角度评估研究想法。 | 研究想法评估、导师式判断 | ⭐⭐⭐⭐ | [查看](https://github.com/HKUSTDial/Supervisor-Skills) |
+| [Tech Paper Template](https://github.com/HKUSTDial/Supervisor-Skills) | Claude / Codex | Research | Supervisor 子技能，用于在写作前构建技术论文逻辑骨架。 | 论文结构规划、贡献与挑战对齐 | ⭐⭐⭐⭐ | [查看](https://github.com/HKUSTDial/Supervisor-Skills) |
+| [Benchmark Paper Template](https://github.com/HKUSTDial/Supervisor-Skills) | Claude / Codex | Research | Supervisor 子技能，用于组织 benchmark 和 evaluation 论文结构。 | Benchmark 设计、数据集构建、评估规划 | ⭐⭐⭐⭐ | [查看](https://github.com/HKUSTDial/Supervisor-Skills) |
+| [Intro Drafter](https://github.com/HKUSTDial/Supervisor-Skills) | Claude / Codex | Research | Supervisor 子技能，用于起草六段式技术论文 Introduction 大纲。 | 引言逻辑、论文故事修复、贡献表达 | ⭐⭐⭐⭐ | [查看](https://github.com/HKUSTDial/Supervisor-Skills) |
+| [Figure Designer](https://github.com/HKUSTDial/Supervisor-Skills) | Claude / Codex | Research | Supervisor 子技能，用于设计动机示例图、方法总览图和实验结果图。 | Figure 1 设计、方法图、结果可视化 | ⭐⭐⭐⭐ | [查看](https://github.com/HKUSTDial/Supervisor-Skills) |
+| [Pre-submission Reviewer](https://github.com/HKUSTDial/Supervisor-Skills) | Claude / Codex | Research | Supervisor 子技能，用于投稿前检查论文逻辑、写作、语法、LaTeX 和图表质量。 | 投稿前论文审查、润色、最终检查 | ⭐⭐⭐⭐ | [查看](https://github.com/HKUSTDial/Supervisor-Skills) |
+| [Vibe Research Workflow](https://github.com/HKUSTDial/Supervisor-Skills) | Claude / Codex | Research | Supervisor 子技能，用于规划负责任的 AI 辅助科研流程，覆盖编码、图表和写作。 | AI 辅助科研治理、工具选择、工作流规划 | ⭐⭐⭐⭐ | [查看](https://github.com/HKUSTDial/Supervisor-Skills) |
 
 ### Writing / 内容写作
 
@@ -79,6 +91,7 @@ Awesome Skills List 是一个基于 README 的 Skills 导航清单项目，用�
 | Skill | Platform | Category | Description | Use Case | Recommend | Link |
 |---|---|---|---|---|---|---|
 | [Marketing Skills](https://github.com/robertbstillwell/marketing-skills) | Claude | Marketing | 面向营销活动与内容工作流的 Skills 集合。 | 营销文案、活动策划、品牌传播 | ⭐⭐⭐ | [查看](https://github.com/robertbstillwell/marketing-skills) |
+| [Marketing Agent Router](https://github.com/msitarzewski/agency-agents) | Codex / AI Agents | Marketing | 本地路由 Skill，改编自 agency-agents 的营销角色指导，目前聚焦小红书/RedNote 运营。 | 社交电商、内容策略、达人合作、活动策划 | ⭐⭐⭐⭐ | [查看](https://github.com/msitarzewski/agency-agents) |
 
 ### Automation / 自动化工作流
 
@@ -99,6 +112,7 @@ Awesome Skills List 是一个基于 README 的 Skills 导航清单项目，用�
 |---|---|---|---|---|---|---|
 | [Awesome Agent Skills](https://github.com/VoltAgent/awesome-agent-skills) | AI Agents | Others | 收集 Agent Skills 和相关资源的导航清单。 | 发现更多 Skill 集合和 Agent 资源 | ⭐⭐⭐⭐ | [查看](https://github.com/VoltAgent/awesome-agent-skills) |
 | [Awesome Claude Skills](https://github.com/BehiSecc/awesome-claude-skills) | Claude | Others | 面向 Claude Skills 的社区维护资源清单。 | 查找 Claude 生态的社区 Skill 资源 | ⭐⭐⭐ | [查看](https://github.com/BehiSecc/awesome-claude-skills) |
+| [Product Agent Router](https://github.com/msitarzewski/agency-agents) | Codex / AI Agents | Others | 本地路由 Skill，改编自 agency-agents 的产品经理角色指导。 | PRD、产品发现、路线图、GTM 简报、结果衡量 | ⭐⭐⭐⭐ | [查看](https://github.com/msitarzewski/agency-agents) |
 
 ## 推荐指数说明
 
