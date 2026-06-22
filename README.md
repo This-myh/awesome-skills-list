@@ -89,6 +89,7 @@ Each row links to the upstream repository or file. When a local install uses onl
 |---|---|---|---|---|---|---|
 | [Oh My Skills](https://github.com/akillness/oh-my-skills) | Claude / AI Agents | Automation | A community skill collection with multiple reusable agent workflow skills. | Agent workflows, reusable task automation, skill browsing | ⭐⭐⭐⭐ | [View](https://github.com/akillness/oh-my-skills) |
 | [Agent Skills](https://github.com/jakenuts/agent-skills) | Claude / AI Agents | Automation | A practical collection of agent skills for repeatable workflows. | Workflow automation, task execution, agent capability extension | ⭐⭐⭐⭐ | [View](https://github.com/jakenuts/agent-skills) |
+| [Xquik Skill](https://github.com/Xquik-dev/x-twitter-scraper) | Claude / Codex / AI Agents | Automation | Agent skill for X data workflows, including tweet search, profile lookup, extraction, monitoring, webhooks and MCP setup. | Social data automation, monitoring, webhook setup, MCP/API integration | ⭐⭐⭐⭐ | [View](https://github.com/Xquik-dev/x-twitter-scraper) |
 | [agency-agents](https://github.com/msitarzewski/agency-agents) | Claude / Codex / Multi-tool | Automation | 225 role-agent files across 16 groups. The local Codex setup adapts only a subset; see the [full roster](./docs/repositories/agency-agents.md). | Specialist agents for engineering, design, marketing, product, security, testing, support and more | ⭐⭐⭐⭐⭐ | [View](https://github.com/msitarzewski/agency-agents) |
 
 ### Multimodal

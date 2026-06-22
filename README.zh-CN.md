@@ -89,6 +89,7 @@
 |---|---|---|---|---|---|---|
 | [Oh My Skills](https://github.com/akillness/oh-my-skills) | Claude / AI Agents | Automation | 包含多种可复用 Agent 工作流 Skills 的社区集合。 | Agent 工作流、任务自动化、Skill 浏览 | ⭐⭐⭐⭐ | [查看](https://github.com/akillness/oh-my-skills) |
 | [Agent Skills](https://github.com/jakenuts/agent-skills) | Claude / AI Agents | Automation | 用于重复性工作流的实用 Agent Skills 集合。 | 工作流自动化、任务执行、Agent 能力扩展 | ⭐⭐⭐⭐ | [查看](https://github.com/jakenuts/agent-skills) |
+| [Xquik Skill](https://github.com/Xquik-dev/x-twitter-scraper) | Claude / Codex / AI Agents | Automation | 面向 X 数据工作流的 Agent Skill，覆盖推文搜索、账号查询、数据提取、监控、webhook 和 MCP 配置。 | 社交数据自动化、监控、webhook 配置、MCP/API 集成 | ⭐⭐⭐⭐ | [查看](https://github.com/Xquik-dev/x-twitter-scraper) |
 | [agency-agents](https://github.com/msitarzewski/agency-agents) | Claude / Codex / Multi-tool | Automation | 上游仓库包含 16 个分组、225 个角色代理文件。当前本地 Codex 只适配其中一部分；见[完整清单](./docs/repositories/agency-agents.zh-CN.md)。 | 工程、设计、营销、产品、安全、测试、支持等 specialist agents | ⭐⭐⭐⭐⭐ | [查看](https://github.com/msitarzewski/agency-agents) |
 
 ### Multimodal / 多模态处理
